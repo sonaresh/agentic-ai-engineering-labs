@@ -1,5 +1,7 @@
 # Agentic AI Engineering Labs
 
+**[Read the complete Day 1 lesson](Day01/LESSON.md)**
+
 A 90-day learning project exploring how AI agents investigate cloud operations and security questions. The first lab uses simulated AWS data so anyone with Python can reproduce the findings.
 
 ## Start here
