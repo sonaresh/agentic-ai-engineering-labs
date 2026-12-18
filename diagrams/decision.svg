@@ -1,0 +1,91 @@
+<svg width="570pt" height="336pt"
+ viewBox="0.00 0.00 569.82 336.32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 316.16)">
+<title>G</title>
+<polygon fill="#f3f7fb" stroke="transparent" points="-20.16,20.16 -20.16,-316.16 549.66,-316.16 549.66,20.16 -20.16,20.16"/>
+<!-- n00 -->
+<g id="node1" class="node">
+<title>n00</title>
+<path fill="#113452" stroke="#cad9e6" d="M259.5,-296C259.5,-296 109.5,-296 109.5,-296 103.5,-296 97.5,-290 97.5,-284 97.5,-284 97.5,-272 97.5,-272 97.5,-266 103.5,-260 109.5,-260 109.5,-260 259.5,-260 259.5,-260 265.5,-260 271.5,-266 271.5,-272 271.5,-272 271.5,-284 271.5,-284 271.5,-290 265.5,-296 259.5,-296"/>
+<text text-anchor="middle" x="184.5" y="-274.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="white">Proposed tool request</text>
+</g>
+<!-- n10 -->
+<g id="node2" class="node">
+<title>n10</title>
+<path fill="white" stroke="#cad9e6" d="M308,-231C308,-231 61,-231 61,-231 55,-231 49,-225 49,-219 49,-219 49,-207 49,-207 49,-201 55,-195 61,-195 61,-195 308,-195 308,-195 314,-195 320,-201 320,-207 320,-207 320,-219 320,-219 320,-225 314,-231 308,-231"/>
+<text text-anchor="middle" x="184.5" y="-209.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#123456">Validate identity, schema and scope</text>
+</g>
+<!-- n00&#45;&gt;n10 -->
+<g id="edge1" class="edge">
+<title>n00&#45;&gt;n10</title>
+<path fill="none" stroke="#557994" d="M184.5,-259.78C184.5,-252.98 184.5,-245.04 184.5,-237.71"/>
+<polygon fill="#557994" stroke="#557994" points="186.78,-237.69 184.5,-231.19 182.23,-237.69 186.78,-237.69"/>
+</g>
+<!-- n20 -->
+<g id="node3" class="node">
+<title>n20</title>
+<path fill="#c8f2ea" stroke="#cad9e6" d="M155,-166C155,-166 12,-166 12,-166 6,-166 0,-160 0,-154 0,-154 0,-142 0,-142 0,-136 6,-130 12,-130 12,-130 155,-130 155,-130 161,-130 167,-136 167,-142 167,-142 167,-154 167,-154 167,-160 161,-166 155,-166"/>
+<text text-anchor="middle" x="83.5" y="-144.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#123456">Denied &#160;· &#160;log reason</text>
+</g>
+<!-- n10&#45;&gt;n20 -->
+<g id="edge2" class="edge">
+<title>n10&#45;&gt;n20</title>
+<path fill="none" stroke="#557994" d="M157.17,-194.95C144.59,-187.11 129.57,-177.74 116.38,-169.51"/>
+<polygon fill="#557994" stroke="#557994" points="117.57,-167.57 110.85,-166.06 115.16,-171.43 117.57,-167.57"/>
+</g>
+<!-- n21 -->
+<g id="node4" class="node">
+<title>n21</title>
+<path fill="#c8f2ea" stroke="#cad9e6" d="M373.5,-166C373.5,-166 197.5,-166 197.5,-166 191.5,-166 185.5,-160 185.5,-154 185.5,-154 185.5,-142 185.5,-142 185.5,-136 191.5,-130 197.5,-130 197.5,-130 373.5,-130 373.5,-130 379.5,-130 385.5,-136 385.5,-142 385.5,-142 385.5,-154 385.5,-154 385.5,-160 379.5,-166 373.5,-166"/>
+<text text-anchor="middle" x="285.5" y="-144.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#123456">Allowed &#160;· &#160;read inventory</text>
+</g>
+<!-- n10&#45;&gt;n21 -->
+<g id="edge3" class="edge">
+<title>n10&#45;&gt;n21</title>
+<path fill="none" stroke="#557994" d="M211.83,-194.95C224.41,-187.11 239.43,-177.74 252.62,-169.51"/>
+<polygon fill="#557994" stroke="#557994" points="253.84,-171.43 258.15,-166.06 251.43,-167.57 253.84,-171.43"/>
+</g>
+<!-- n30 -->
+<g id="node5" class="node">
+<title>n30</title>
+<path fill="white" stroke="#cad9e6" d="M259.5,-101C259.5,-101 65.5,-101 65.5,-101 59.5,-101 53.5,-95 53.5,-89 53.5,-89 53.5,-77 53.5,-77 53.5,-71 59.5,-65 65.5,-65 65.5,-65 259.5,-65 259.5,-65 265.5,-65 271.5,-71 271.5,-77 271.5,-77 271.5,-89 271.5,-89 271.5,-95 265.5,-101 259.5,-101"/>
+<text text-anchor="middle" x="162.5" y="-79.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#123456">Partial evidence &#160;· &#160;flag gaps</text>
+</g>
+<!-- n21&#45;&gt;n30 -->
+<g id="edge4" class="edge">
+<title>n21&#45;&gt;n30</title>
+<path fill="none" stroke="#557994" d="M252.21,-129.95C236.63,-121.97 217.95,-112.4 201.69,-104.07"/>
+<polygon fill="#557994" stroke="#557994" points="202.63,-102 195.81,-101.06 200.56,-106.05 202.63,-102"/>
+</g>
+<!-- n31 -->
+<g id="node6" class="node">
+<title>n31</title>
+<path fill="white" stroke="#cad9e6" d="M517.5,-101C517.5,-101 301.5,-101 301.5,-101 295.5,-101 289.5,-95 289.5,-89 289.5,-89 289.5,-77 289.5,-77 289.5,-71 295.5,-65 301.5,-65 301.5,-65 517.5,-65 517.5,-65 523.5,-65 529.5,-71 529.5,-77 529.5,-77 529.5,-89 529.5,-89 529.5,-95 523.5,-101 517.5,-101"/>
+<text text-anchor="middle" x="409.5" y="-79.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#123456">Complete evidence &#160;· &#160;calculate</text>
+</g>
+<!-- n21&#45;&gt;n31 -->
+<g id="edge5" class="edge">
+<title>n21&#45;&gt;n31</title>
+<path fill="none" stroke="#557994" d="M319.06,-129.95C334.77,-121.97 353.6,-112.4 370,-104.07"/>
+<polygon fill="#557994" stroke="#557994" points="371.15,-106.03 375.92,-101.06 369.09,-101.98 371.15,-106.03"/>
+</g>
+<!-- n40 -->
+<g id="node7" class="node">
+<title>n40</title>
+<path fill="white" stroke="#cad9e6" d="M399.5,-36C399.5,-36 171.5,-36 171.5,-36 165.5,-36 159.5,-30 159.5,-24 159.5,-24 159.5,-12 159.5,-12 159.5,-6 165.5,0 171.5,0 171.5,0 399.5,0 399.5,0 405.5,0 411.5,-6 411.5,-12 411.5,-12 411.5,-24 411.5,-24 411.5,-30 405.5,-36 399.5,-36"/>
+<text text-anchor="middle" x="285.5" y="-14.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#123456">Report coverage and cite sources</text>
+</g>
+<!-- n30&#45;&gt;n40 -->
+<g id="edge6" class="edge">
+<title>n30&#45;&gt;n40</title>
+<path fill="none" stroke="#557994" d="M195.79,-64.95C211.37,-56.97 230.05,-47.4 246.31,-39.07"/>
+<polygon fill="#557994" stroke="#557994" points="247.44,-41.05 252.19,-36.06 245.37,-37 247.44,-41.05"/>
+</g>
+<!-- n31&#45;&gt;n40 -->
+<g id="edge7" class="edge">
+<title>n31&#45;&gt;n40</title>
+<path fill="none" stroke="#557994" d="M375.94,-64.95C360.23,-56.97 341.4,-47.4 325,-39.07"/>
+<polygon fill="#557994" stroke="#557994" points="325.91,-36.98 319.08,-36.06 323.85,-41.03 325.91,-36.98"/>
+</g>
+</g>
+</svg>

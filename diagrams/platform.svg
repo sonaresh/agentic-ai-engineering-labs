@@ -1,0 +1,145 @@
+<svg width="670pt" height="466pt"
+ viewBox="0.00 0.00 669.82 466.32" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(20.16 446.16)">
+<title>G</title>
+<polygon fill="#f3f7fb" stroke="transparent" points="-20.16,20.16 -20.16,-446.16 649.66,-446.16 649.66,20.16 -20.16,20.16"/>
+<!-- n00 -->
+<g id="node1" class="node">
+<title>n00</title>
+<path fill="#113452" stroke="#cad9e6" d="M430,-426C430,-426 178,-426 178,-426 172,-426 166,-420 166,-414 166,-414 166,-402 166,-402 166,-396 172,-390 178,-390 178,-390 430,-390 430,-390 436,-390 442,-396 442,-402 442,-402 442,-414 442,-414 442,-420 436,-426 430,-426"/>
+<text text-anchor="middle" x="304" y="-404.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="white">Platform engineer &#160;/ &#160;Security analyst</text>
+</g>
+<!-- n10 -->
+<g id="node2" class="node">
+<title>n10</title>
+<path fill="white" stroke="#cad9e6" d="M432,-361C432,-361 176,-361 176,-361 170,-361 164,-355 164,-349 164,-349 164,-337 164,-337 164,-331 170,-325 176,-325 176,-325 432,-325 432,-325 438,-325 444,-331 444,-337 444,-337 444,-349 444,-349 444,-355 438,-361 432,-361"/>
+<text text-anchor="middle" x="304" y="-339.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#123456">Portal or CLI &#160;· &#160;authenticated request</text>
+</g>
+<!-- n00&#45;&gt;n10 -->
+<g id="edge1" class="edge">
+<title>n00&#45;&gt;n10</title>
+<path fill="none" stroke="#557994" d="M304,-389.78C304,-382.98 304,-375.04 304,-367.71"/>
+<polygon fill="#557994" stroke="#557994" points="306.28,-367.69 304,-361.19 301.73,-367.69 306.28,-367.69"/>
+</g>
+<!-- n20 -->
+<g id="node3" class="node">
+<title>n20</title>
+<path fill="#c8f2ea" stroke="#cad9e6" d="M440,-296C440,-296 168,-296 168,-296 162,-296 156,-290 156,-284 156,-284 156,-272 156,-272 156,-266 162,-260 168,-260 168,-260 440,-260 440,-260 446,-260 452,-266 452,-272 452,-272 452,-284 452,-284 452,-290 446,-296 440,-296"/>
+<text text-anchor="middle" x="304" y="-274.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#123456">Agent controller &#160;· &#160;scope, state, budget</text>
+</g>
+<!-- n10&#45;&gt;n20 -->
+<g id="edge2" class="edge">
+<title>n10&#45;&gt;n20</title>
+<path fill="none" stroke="#557994" d="M304,-324.78C304,-317.98 304,-310.04 304,-302.71"/>
+<polygon fill="#557994" stroke="#557994" points="306.28,-302.69 304,-296.19 301.73,-302.69 306.28,-302.69"/>
+</g>
+<!-- n30 -->
+<g id="node4" class="node">
+<title>n30</title>
+<path fill="white" stroke="#cad9e6" d="M177,-231C177,-231 55,-231 55,-231 49,-231 43,-225 43,-219 43,-219 43,-207 43,-207 43,-201 49,-195 55,-195 55,-195 177,-195 177,-195 183,-195 189,-201 189,-207 189,-207 189,-219 189,-219 189,-225 183,-231 177,-231"/>
+<text text-anchor="middle" x="116" y="-209.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#123456">Runbook retrieval</text>
+</g>
+<!-- n20&#45;&gt;n30 -->
+<g id="edge3" class="edge">
+<title>n20&#45;&gt;n30</title>
+<path fill="none" stroke="#557994" d="M253.12,-259.95C228.46,-251.69 198.75,-241.73 173.29,-233.2"/>
+<polygon fill="#557994" stroke="#557994" points="173.8,-230.97 166.92,-231.06 172.36,-235.28 173.8,-230.97"/>
+</g>
+<!-- n31 -->
+<g id="node5" class="node">
+<title>n31</title>
+<path fill="white" stroke="#cad9e6" d="M357.5,-231C357.5,-231 250.5,-231 250.5,-231 244.5,-231 238.5,-225 238.5,-219 238.5,-219 238.5,-207 238.5,-207 238.5,-201 244.5,-195 250.5,-195 250.5,-195 357.5,-195 357.5,-195 363.5,-195 369.5,-201 369.5,-207 369.5,-207 369.5,-219 369.5,-219 369.5,-225 363.5,-231 357.5,-231"/>
+<text text-anchor="middle" x="304" y="-209.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#123456">Read&#45;only tools</text>
+</g>
+<!-- n20&#45;&gt;n31 -->
+<g id="edge4" class="edge">
+<title>n20&#45;&gt;n31</title>
+<path fill="none" stroke="#557994" d="M304,-259.78C304,-252.98 304,-245.04 304,-237.71"/>
+<polygon fill="#557994" stroke="#557994" points="306.28,-237.69 304,-231.19 301.73,-237.69 306.28,-237.69"/>
+</g>
+<!-- n32 -->
+<g id="node6" class="node">
+<title>n32</title>
+<path fill="white" stroke="#cad9e6" d="M536.5,-231C536.5,-231 443.5,-231 443.5,-231 437.5,-231 431.5,-225 431.5,-219 431.5,-219 431.5,-207 431.5,-207 431.5,-201 437.5,-195 443.5,-195 443.5,-195 536.5,-195 536.5,-195 542.5,-195 548.5,-201 548.5,-207 548.5,-207 548.5,-219 548.5,-219 548.5,-225 542.5,-231 536.5,-231"/>
+<text text-anchor="middle" x="490" y="-209.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#123456">Policy checks</text>
+</g>
+<!-- n20&#45;&gt;n32 -->
+<g id="edge5" class="edge">
+<title>n20&#45;&gt;n32</title>
+<path fill="none" stroke="#557994" d="M354.33,-259.95C378.73,-251.69 408.13,-241.73 433.32,-233.2"/>
+<polygon fill="#557994" stroke="#557994" points="434.2,-235.3 439.63,-231.06 432.74,-230.99 434.2,-235.3"/>
+</g>
+<!-- n40 -->
+<g id="node7" class="node">
+<title>n40</title>
+<path fill="white" stroke="#cad9e6" d="M158,-166C158,-166 12,-166 12,-166 6,-166 0,-160 0,-154 0,-154 0,-142 0,-142 0,-136 6,-130 12,-130 12,-130 158,-130 158,-130 164,-130 170,-136 170,-142 170,-142 170,-154 170,-154 170,-160 164,-166 158,-166"/>
+<text text-anchor="middle" x="85" y="-144.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#123456">Approved documents</text>
+</g>
+<!-- n30&#45;&gt;n40 -->
+<g id="edge6" class="edge">
+<title>n30&#45;&gt;n40</title>
+<path fill="none" stroke="#557994" d="M107.53,-194.78C104.11,-187.84 100.12,-179.72 96.45,-172.26"/>
+<polygon fill="#557994" stroke="#557994" points="98.37,-171.02 93.46,-166.19 94.29,-173.03 98.37,-171.02"/>
+</g>
+<!-- n41 -->
+<g id="node8" class="node">
+<title>n41</title>
+<path fill="white" stroke="#cad9e6" d="M408,-166C408,-166 200,-166 200,-166 194,-166 188,-160 188,-154 188,-154 188,-142 188,-142 188,-136 194,-130 200,-130 200,-130 408,-130 408,-130 414,-130 420,-136 420,-142 420,-142 420,-154 420,-154 420,-160 414,-166 408,-166"/>
+<text text-anchor="middle" x="304" y="-144.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#123456">AWS inventory and EKS events</text>
+</g>
+<!-- n31&#45;&gt;n41 -->
+<g id="edge7" class="edge">
+<title>n31&#45;&gt;n41</title>
+<path fill="none" stroke="#557994" d="M304,-194.78C304,-187.98 304,-180.04 304,-172.71"/>
+<polygon fill="#557994" stroke="#557994" points="306.28,-172.69 304,-166.19 301.73,-172.69 306.28,-172.69"/>
+</g>
+<!-- n42 -->
+<g id="node9" class="node">
+<title>n42</title>
+<path fill="white" stroke="#cad9e6" d="M617.5,-166C617.5,-166 450.5,-166 450.5,-166 444.5,-166 438.5,-160 438.5,-154 438.5,-154 438.5,-142 438.5,-142 438.5,-136 444.5,-130 450.5,-130 450.5,-130 617.5,-130 617.5,-130 623.5,-130 629.5,-136 629.5,-142 629.5,-142 629.5,-154 629.5,-154 629.5,-160 623.5,-166 617.5,-166"/>
+<text text-anchor="middle" x="534" y="-144.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#123456">Terraform plan and rules</text>
+</g>
+<!-- n32&#45;&gt;n42 -->
+<g id="edge8" class="edge">
+<title>n32&#45;&gt;n42</title>
+<path fill="none" stroke="#557994" d="M502.02,-194.78C506.97,-187.7 512.77,-179.39 518.07,-171.82"/>
+<polygon fill="#557994" stroke="#557994" points="520.13,-172.83 521.99,-166.19 516.4,-170.22 520.13,-172.83"/>
+</g>
+<!-- n50 -->
+<g id="node10" class="node">
+<title>n50</title>
+<path fill="white" stroke="#cad9e6" d="M484.5,-101C484.5,-101 123.5,-101 123.5,-101 117.5,-101 111.5,-95 111.5,-89 111.5,-89 111.5,-77 111.5,-77 111.5,-71 117.5,-65 123.5,-65 123.5,-65 484.5,-65 484.5,-65 490.5,-65 496.5,-71 496.5,-77 496.5,-77 496.5,-89 496.5,-89 496.5,-95 490.5,-101 484.5,-101"/>
+<text text-anchor="middle" x="304" y="-79.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#123456">Evidence report &#160;· &#160;source, time, coverage, unknowns</text>
+</g>
+<!-- n40&#45;&gt;n50 -->
+<g id="edge9" class="edge">
+<title>n40&#45;&gt;n50</title>
+<path fill="none" stroke="#557994" d="M144.26,-129.95C173.36,-121.58 208.49,-111.48 238.39,-102.87"/>
+<polygon fill="#557994" stroke="#557994" points="239.07,-105.05 244.69,-101.06 237.81,-100.67 239.07,-105.05"/>
+</g>
+<!-- n41&#45;&gt;n50 -->
+<g id="edge10" class="edge">
+<title>n41&#45;&gt;n50</title>
+<path fill="none" stroke="#557994" d="M304,-129.78C304,-122.98 304,-115.04 304,-107.71"/>
+<polygon fill="#557994" stroke="#557994" points="306.28,-107.69 304,-101.19 301.73,-107.69 306.28,-107.69"/>
+</g>
+<!-- n42&#45;&gt;n50 -->
+<g id="edge11" class="edge">
+<title>n42&#45;&gt;n50</title>
+<path fill="none" stroke="#557994" d="M471.76,-129.95C441.2,-121.58 404.31,-111.48 372.9,-102.87"/>
+<polygon fill="#557994" stroke="#557994" points="373.16,-100.59 366.29,-101.06 371.96,-104.97 373.16,-100.59"/>
+</g>
+<!-- n60 -->
+<g id="node11" class="node">
+<title>n60</title>
+<path fill="white" stroke="#cad9e6" d="M453,-36C453,-36 155,-36 155,-36 149,-36 143,-30 143,-24 143,-24 143,-12 143,-12 143,-6 149,0 155,0 155,0 453,0 453,0 459,0 465,-6 465,-12 465,-12 465,-24 465,-24 465,-30 459,-36 453,-36"/>
+<text text-anchor="middle" x="304" y="-14.6" font-family="Helvetica,sans-Serif" font-size="13.00" fill="#123456">Human review &#160;→ &#160;separate change pipeline</text>
+</g>
+<!-- n50&#45;&gt;n60 -->
+<g id="edge12" class="edge">
+<title>n50&#45;&gt;n60</title>
+<path fill="none" stroke="#557994" d="M304,-64.78C304,-57.98 304,-50.04 304,-42.71"/>
+<polygon fill="#557994" stroke="#557994" points="306.28,-42.69 304,-36.19 301.73,-42.69 306.28,-42.69"/>
+</g>
+</g>
+</svg>

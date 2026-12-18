@@ -1,39 +1,57 @@
-# Agentic AI Engineering Labs
+# Agentic AI Engineering Roadmap
 
-**[Read the complete Day 1 lesson](Day01/LESSON.md)**
+**90 days · 12 phases · 180 planned hours**  
+Platform engineering / Cloud infrastructure / Cloud security
 
-A 90-day learning project exploring how AI agents investigate cloud operations and security questions. The first lab uses simulated AWS data so anyone with Python can reproduce the findings.
+Build an assistant that investigates a failed Kubernetes rollout, checks related cloud findings and drafts an evidence-backed change request. Start with four simulated EBS volumes. Finish by defending the design, permissions and operating cost in an architecture review.
 
-## Start here
+[Day 1 complete lesson](Day01/LESSON.md) · [Lab guide](Day01/README.md) · [Python source](Day01/day01_agent.py) · [Capstone brief](CAPSTONE.md)
 
-Run this command from the repository root with Python 3.10 or later.
+## Complete technical syllabus
+
+Select any phase for its daily plan, lab, acceptance check and portfolio deliverable. Day 1 includes runnable code. Days 2–90 are a planned curriculum.
+
+| Phase | Days | Technical syllabus | Portfolio evidence |
+| --- | --- | --- | --- |
+| 01 | 1–5 | [AI foundations](syllabus/phase-01.md) | Intent test matrix |
+| 02 | 6–12 | [Python for AI engineering](syllabus/phase-02.md) | Inventory API and automated tests |
+| 03 | 13–19 | [LLMs and structured outputs](syllabus/phase-03.md) | Versioned prompt and routing scorecard |
+| 04 | 20–25 | [Embeddings and vector search](syllabus/phase-04.md) | Search benchmark and index design |
+| 05 | 26–35 | [Retrieval-augmented generation](syllabus/phase-05.md) | Cited answers and retrieval evaluation |
+| 06 | 36–45 | [Agents and tool calling](syllabus/phase-06.md) | Agent trace with stop reasons |
+| 07 | 46–55 | [LangChain and LangGraph](syllabus/phase-07.md) | Incident graph and replay test |
+| 08 | 56–62 | [Model Context Protocol](syllabus/phase-08.md) | MCP server contract and test client |
+| 09 | 63–69 | [Multi-agent systems](syllabus/phase-09.md) | Architecture decision record |
+| 10 | 70–76 | [Amazon Bedrock and AgentCore](syllabus/phase-10.md) | Deployment plan and permissions matrix |
+| 11 | 77–83 | [Security, evaluation and observability](syllabus/phase-11.md) | CI evaluation report and trace sample |
+| 12 | 84–90 | [Enterprise capstone](syllabus/phase-12.md) | Recorded demo, architecture review and scorecard |
+
+## How the project develops
+
+![Course progression](diagrams/progress.svg)
+
+Use each two-hour session for 25 minutes of concepts, 75 minutes of implementation and 20 minutes of testing and notes.
+
+| Review | What you should be ready to demonstrate |
+| --- | --- |
+| Day 30 | Retrieve an EKS runbook and explain why it ranked above another document. |
+| Day 60 | Resume an investigation and call a local MCP tool with a validated request. |
+| Day 90 | Defend a scoped agent design using failure tests, evidence coverage, response time and cost. |
+
+## Target architecture
+
+![Cloud investigation assistant](diagrams/platform.svg)
+
+The model proposes an operation. Application code checks identity and scope, then executes a permitted read. Python calculates totals. A separate change process handles approved remediation.
+
+## Start locally
+
+Run from the repository root with Python 3.10 or later.
 
 ```powershell
 python Day01/day01_agent.py
 ```
 
-Enter `Find all unencrypted EBS volumes`. You should see two volumes totaling 700 GiB. No AWS account, API key or package installation is needed.
+Enter `Find all unencrypted EBS volumes`. Expect two matches totaling 700 GiB. Day 1 needs no cloud account or API key.
 
-[Day 1 lab guide](Day01/README.md) · [Python source](Day01/day01_agent.py)
-
-## Roadmap
-
-Only Day 1 is included so far. The remaining labs are planned.
-
-| Days | Focus | Goal |
-| --- | --- | --- |
-| 1–12 | AI fundamentals and Python | Build a local assistant |
-| 13–25 | LLMs, prompts and embeddings | Search technical documents by meaning |
-| 26–35 | Retrieval-augmented generation | Answer questions with citations |
-| 36–55 | Tool calling and LangGraph | Investigate incidents with a stateful agent |
-| 56–69 | MCP and multi-agent workflows | Coordinate specialized tools and agents |
-| 70–83 | Amazon Bedrock, AgentCore and evaluation | Measure reliability and enforce access controls |
-| 84–90 | Capstone | Build a cloud security investigation assistant |
-
-## Design question
-
-Which decisions benefit from a model? Day 1 establishes a baseline. Python can calculate storage exactly, but a keyword check misses common paraphrases. Future labs will test whether a model can choose the correct tool while Python continues to calculate and verify the result.
-
-## Contributing a lab
-
-Use a numbered folder such as `Day02`. Include a README with the goal, run command, expected output and one failure case. Use synthetic examples and keep credentials, customer data and live logs out of Git.
+Use fictional fixtures in public commits. Keep credentials, customer details, internal hostnames and live logs outside the repository.
