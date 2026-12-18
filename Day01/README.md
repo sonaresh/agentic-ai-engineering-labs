@@ -1,5 +1,7 @@
 # Day 1 · Investigate EBS encryption
 
+**[Read the complete Day 1 lesson](LESSON.md)**
+
 [Course roadmap](../README.md) · [Source code](day01_agent.py)
 
 ## Goal
